@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Dimension one, pure, rank-deficient and coincident states are included.",
+      "clause": "density-marginals",
+      "conclusion": "The same two arbitrary density matrices enter the cost and decomposition.",
+      "definitions": "Fin n indexes an orthonormal coordinate basis. PosSemidef and trace one encode density.",
+      "dependencies": "Definitions 8–9 use density states. Proposition 26 uses states on a finite complex Hilbert space.",
+      "hypotheses": "All and only the stated dimension, positivity and trace hypotheses occur.",
+      "nonvacuity": "A projector of a standard basis vector is a trace-one positive semidefinite matrix for every n ≥ 1.",
+      "quantifiers": "Every positive finite dimension and every pair of matrices in that dimension.",
+      "scope_and_credit": "Beatty and Stilck França supply the original setting. The target covers its finite-dimensional trace-ground case.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Identical rays have distance zero and orthogonal rays have distance one.",
+      "clause": "pure-state-ground",
+      "conclusion": "The radical encodes Eq. (81) and is invariant under a unit complex phase of either vector.",
+      "definitions": "The projector is vecMulVec v (star v). The sum is the Hermitian inner product, and normSq is its squared modulus.",
+      "dependencies": "Eq. (81) gives the radical and its factor of one half in the trace-norm expression.",
+      "hypotheses": "The subtype condition requires the sum of squared coordinate moduli to be one.",
+      "nonvacuity": "For n ≥ 1 unit vectors exist, and in dimension two the basis rays have distance one.",
+      "quantifiers": "The distance is defined on every pair of unit vectors in the common dimension.",
+      "scope_and_credit": "The pure-state trace ground is from Beatty and Stilck França, §V.B.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Duplicate rays can be merged at the level of pairs. The weights and their bounded ground distances make the cost summable.",
+      "clause": "countable-plan-cost",
+      "conclusion": "The cost is the sum of the shared weights times the pure-state distances, the p = 1 instance of Definition 9.",
+      "definitions": "TraceGroundPlan stores two HasSum marginal equations with one shared weight sequence and HasSum weight 1.",
+      "dependencies": "Definitions 8–9, Eqs. (11)–(16). Proposition 16 supplies a finite optimizer for this continuous ground.",
+      "hypotheses": "Positive entries give the paper's plan after zeros are removed. Finite plans can be padded with zeros.",
+      "nonvacuity": "The spectral product plan has the specified two marginals and mass one, so the real infimum is over an inhabited set bounded below by zero.",
+      "quantifiers": "The infimum ranges over all admissible finite or countable families via natural-number indexing.",
+      "scope_and_credit": "The manuscript and target retain the paper's countable-plan domain.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A zero difference gives half trace norm zero. The formula also covers singular nonzero differences.",
+      "clause": "equality-lower-bound",
+      "conclusion": "The equality side of the equivalence is precisely attainment of the Eq. (62) lower bound under Eq. (82).",
+      "definitions": "traceGroundHalfTraceNorm uses the real part of the trace of the positive square root of ΔᴴΔ, divided by two.",
+      "dependencies": "Proposition 23 and Eq. (62), the equality question on p. 15, and Proposition 26 and Eq. (82).",
+      "hypotheses": "Positive semidefinite marginals give a Hermitian difference, and trace one gives it trace zero.",
+      "nonvacuity": "Pure pairs attain the bound, including distinct nonorthogonal rays and orthogonal rays.",
+      "quantifiers": "The equality is tested separately for each admissible pair ρ, σ.",
+      "scope_and_credit": "The cited authors posed the general question and identified this special bound. The same paper gives the pure-pair case in Proposition 24(2).",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "For equal states the moving family is empty. The value t = 1 permits one amplitude to be zero. Orthogonality of E₊ and E₋ normalizes both blended vectors.",
+      "clause": "spectral-certificate",
+      "conclusion": "Both marginal identities hold with the same R, the same weights, and the same complex vectors. The target asserts necessity and sufficiency.",
+      "definitions": "E₊ and E₋ are spans of the eigenvectors of Δ with strictly positive and strictly negative eigenvalues. Both projector arguments swap the two real square-root amplitudes on the same vectors.",
+      "dependencies": "TrureTuring's HasSpectralCertificate and wasserstein_eq_traceNorm_iff at the fixed commit give the exact certificate and both implications.",
+      "hypotheses": "R is positive semidefinite. Each moving weight is positive and 0 < t ≤ 1. Each u and v is a unit vector in its specified subspace.",
+      "nonvacuity": "Orthogonal rank-one projectors in dimension two give a certificate with one moving pair, w = t = 1, and R = 0.",
+      "quantifiers": "One R and one finite family of shared weights, parameters and pairs of vectors are existentially quantified for both marginals.",
+      "scope_and_credit": "Credit the original equality question to Beatty and Stilck França and the finite-dimensional trace-ground classification to TrureTuring #35123.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "60f4fd2216a33349d468b7a09ef873d0806c28a9c54da5e7ef2f17f891bc7626",
+  "repository": "lean4human/L4H-20261209-044116-14F3-BeattyStilckFrancaTraceGroundEquality",
+  "reviewer_operation": "site-review-OQVhFboaAXUmVe6SkC8sNpqDCbAcDp3bqH36l9-md9M",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Emily Beatty and Daniel Stilck França, arXiv:2402.16477v2, §IV.A, Proposition 23 and Eq. (62) on p. 14, and the equality question on p. 15. Definitions 8–9 and Eqs. (11)–(16) give the coupling cost. Section V.B, Eq. (81) and Proposition 26, Eq. (82), fix the trace ground and the resulting bound. The registered case fixes order one, the normalized pure-state trace ground and finite complex dimension. The original question allows other ground distances in its setting. Beatty and Stilck França posed the equality question. TrureTuring preregistration #35123 supplies the spectral certificate for this case. The fixed v2 PDF is the basis for the exact formulae and locators. The version-of-record preview, DOI 10.1007/s00023-025-01557-z, repeats the question in Appendix C and points to §4.1. The frozen draft reproduces the registered English statement. The parallel Chinese text and frozen Lean target preserve the same quantifiers and both certificate equations.",
+  "source_digest": "195f54a3a6b64a88b50e7271ff1dea0f25a6f8f02285c3e9286a3654e011de92",
+  "target_id": "proposition"
+}

@@ -24,6 +24,30 @@
           "value": "该分类确定量子耦合代价何时恰好等于归一化迹距离，并给出两个边缘态对每个非平凡输运对相对相位的共同约束。"
         }
       },
+      "review": {
+        "boundary_cases": "Coincident marginals admit m = 0 and R = ρ, including the only density pair in dimension one. Rank-deficient states are allowed. t = 1 gives orthogonal moving pairs. The strict spectral subspaces exclude zero eigenvalues and are orthogonal.",
+        "correspondence": {
+          "conclusion": "The coupling cost attains half the trace norm of the difference exactly when the shared-remainder spectral certificate holds.",
+          "correspondence": "The frozen bilingual text and Lean agree on the domain, both marginals, weight normalization, overlap formula, factor of one half, finite certificate and two implications. Padding or dropping zero weights leaves the original cost set unchanged.",
+          "definitions": "Pure projectors zz*, Eq. (81)'s normalized trace ground, countable coupling plans, the real cost infimum, half trace norm and the strict spectral subspaces are represented explicitly in the target.",
+          "hypotheses": "All finite complex dimensions n ≥ 1 and all complex positive semidefinite trace-one matrices.",
+          "reviewer": "site-review-OQVhFboaAXUmVe6SkC8sNpqDCbAcDp3bqH36l9-md9M",
+          "scope": "The registered case fixes order one, the normalized pure-state trace ground and finite complex dimension. The original question allows other ground distances in its setting. Beatty and Stilck França posed the equality question. TrureTuring preregistration #35123 supplies the spectral certificate for this case.",
+          "source_statement": "Emily Beatty and Daniel Stilck França, arXiv:2402.16477v2, §IV.A, Proposition 23 and Eq. (62) on p. 14, and the equality question on p. 15. Definitions 8–9 and Eqs. (11)–(16) give the coupling cost. Section V.B, Eq. (81) and Proposition 26, Eq. (82), fix the trace ground and the resulting bound."
+        },
+        "dependencies": "Definitions 8–9 give the original countable-plan infimum. Proposition 16 gives finite attainment in continuous finite-dimensional settings. Proposition 26 identifies the lower bound. The target uses Mathlib matrix order, Hermitian eigenvectors and continuous functional calculus. The proof cites the TrureTuring theorem at 150fa8326d7ceb83d193426db10090878718f520.",
+        "domains": "For each natural n with 0 < n, both marginals are complex matrices indexed by Fin n. A plan is indexed by ℕ, its weights are real, and its source and target vectors have squared norm one. The moving terms are indexed by Fin m with real weights and amplitudes.",
+        "evidence": {
+          "audit_sha256": "b4a90b79d83369b336ffe3c7bc00c91d48e561070a4dcfbcef5610b3117981fb",
+          "owner_pull_request": 1,
+          "proposal_sha256": "60f4fd2216a33349d468b7a09ef873d0806c28a9c54da5e7ef2f17f891bc7626"
+        },
+        "nonvacuity": "Products of the spectral probability weights of the two marginals give a finite plan for every admissible pair. Two distinct pure states are nontrivial equality examples, as Proposition 24(2) explains.",
+        "preparer": "site-publication-1731e74974c368dbdc0bdb838d29b5cf6c9653c7",
+        "reviewer": "site-review-OQVhFboaAXUmVe6SkC8sNpqDCbAcDp3bqH36l9-md9M",
+        "source_sha256": "195f54a3a6b64a88b50e7271ff1dea0f25a6f8f02285c3e9286a3654e011de92",
+        "target_digest": "7f0ea0dbca5a9b7246d14ee0521b63fd13fdc9600d05c8f7cc07bf6768dca6a2"
+      },
       "source": {
         "authors": [
           "Emily Beatty",
@@ -35,7 +59,7 @@
         "revision": "1731e74974c368dbdc0bdb838d29b5cf6c9653c7",
         "sha256": "195f54a3a6b64a88b50e7271ff1dea0f25a6f8f02285c3e9286a3654e011de92"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "7f0ea0dbca5a9b7246d14ee0521b63fd13fdc9600d05c8f7cc07bf6768dca6a2"
     }
   }
