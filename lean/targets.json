@@ -9,5 +9,34 @@
   "harness_revision": "3c7feca4c5b3db77c2eb837228d8c3240ce17095",
   "repository": "lean4human/L4H-20261209-044116-14F3-BeattyStilckFrancaTraceGroundEquality",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Let $n\\ge 1$, and let $\\rho,\\sigma$ be positive semidefinite trace-one matrices on $\\mathbb C^n$. For a vector $z$ write $P_z=zz^*$. For unit vectors $x,y$, use the normalized trace distance on pure states\n$$\nd(x,y)=\\tfrac12\\|P_x-P_y\\|_1=\\sqrt{1-|\\langle x,y\\rangle|^2}.\n$$\nLet $W_1^d(\\rho,\\sigma)$ be the infimum of $\\sum_j q_j d(x_j,y_j)$ over finite or countable families of unit-vector pairs and positive real weights $q_j$ with $\\sum_j q_j=1$, $\\sum_j q_jP_{x_j}=\\rho$, and $\\sum_j q_jP_{y_j}=\\sigma$.\n\nBeatty and Stilck França ask when the double-dual lower bound in Eq. (62) is attained. For this ground, Proposition 26 identifies the double-dual norm with $\\tfrac12\\|\\rho-\\sigma\\|_1$. Let $E_+$ and $E_-$ be the strict positive and negative spectral subspaces of $\\Delta=\\rho-\\sigma$, respectively. Show that\n$$\nW_1^d(\\rho,\\sigma)=\\tfrac12\\|\\Delta\\|_1\n$$\nif and only if there are a single positive semidefinite matrix $R$, a nonnegative integer $m$, and, for each $1\\le i\\le m$, a real weight $w_i>0$, a real parameter $0<t_i\\le1$, and unit vectors $u_i\\in E_+$ and $v_i\\in E_-$ such that\n$$\n\\begin{aligned}\n\\rho &= R + \\sum_{i=1}^{m} w_i P_{a_i u_i+b_i v_i},\\\\\n\\sigma &= R + \\sum_{i=1}^{m} w_i P_{b_i u_i+a_i v_i},\n\\qquad\na_i=\\sqrt{(1+t_i)/2},\\quad b_i=\\sqrt{(1-t_i)/2}.\n\\end{aligned}\n$$\nBoth projectors in each pair use the same complex vectors $u_i,v_i$. For $\\rho=\\sigma$, the certificate allows $m=0$ and $R=\\rho$.",
+          "title": "Equality in Beatty–Stilck França Eq. (62) for the order-one trace-ground quantum Wasserstein distance",
+          "value": "The classification determines exactly when the coupling cost attains the normalized trace distance, including how the two marginals constrain the relative phase of each moving pair."
+        },
+        "zh": {
+          "statement": "设 $n\\ge1$，$\\rho,\\sigma$ 为 $\\mathbb C^n$ 上迹为 $1$ 的半正定矩阵。对向量 $z$ 记 $P_z=zz^*$。对单位向量 $x,y$，以归一化迹距离作为纯态上的基度量\n$$\nd(x,y)=\\tfrac12\\|P_x-P_y\\|_1=\\sqrt{1-|\\langle x,y\\rangle|^2}.\n$$\n令 $W_1^d(\\rho,\\sigma)$ 为所有有限或可数输运计划的代价 $\\sum_j q_j d(x_j,y_j)$ 的下确界。每个计划由单位向量对和正实权重 $q_j$ 组成，满足 $\\sum_j q_j=1$、$\\sum_j q_jP_{x_j}=\\rho$ 和 $\\sum_j q_jP_{y_j}=\\sigma$。\n\nBeatty 与 Stilck França 询问式（62）的双重对偶下界何时达到。对于这里的基度量，命题 26 将双重对偶范数化为 $\\tfrac12\\|\\rho-\\sigma\\|_1$。令 $\\Delta=\\rho-\\sigma$，记其严格正、负谱子空间分别为 $E_+$ 和 $E_-$。证明\n$$\nW_1^d(\\rho,\\sigma)=\\tfrac12\\|\\Delta\\|_1\n$$\n当且仅当存在同一个半正定矩阵 $R$、非负整数 $m$，且对每个 $1\\le i\\le m$ 存在实权重 $w_i>0$、实参数 $0<t_i\\le1$ 以及单位向量 $u_i\\in E_+$ 和 $v_i\\in E_-$，满足\n$$\n\\begin{aligned}\n\\rho &= R + \\sum_{i=1}^{m} w_i P_{a_i u_i+b_i v_i},\\\\\n\\sigma &= R + \\sum_{i=1}^{m} w_i P_{b_i u_i+a_i v_i},\n\\qquad\na_i=\\sqrt{(1+t_i)/2},\\quad b_i=\\sqrt{(1-t_i)/2}.\n\\end{aligned}\n$$\n每对投影使用同一组复向量 $u_i,v_i$。当 $\\rho=\\sigma$ 时，可取 $m=0$、$R=\\rho$。",
+          "title": "Beatty–Stilck França 式（62）的等号条件（一阶归一化迹距离量子输运）",
+          "value": "该分类确定量子耦合代价何时恰好等于归一化迹距离，并给出两个边缘态对每个非平凡输运对相对相位的共同约束。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Emily Beatty",
+          "Daniel Stilck França"
+        ],
+        "locator": "§IV.A, Proposition 23, Eq. (62), p. 14, and the equality question on p. 15. Definitions 8–9 and §V.B, Proposition 26, Eqs. (81)–(82), p. 17.",
+        "path": "README.md",
+        "prior_credit": "Beatty and Stilck França posed the equality question. In their paper, Proposition 26 computes the double dual for the trace ground, Proposition 24(2) gives equality for two pure states, and Proposition 16 gives finite attainment. The fixed TrureTuring theorem for preregistration #35123 proves the finite-dimensional order-one trace-ground classification in both directions.\n\n等号问题由 Beatty 与 Stilck França 提出。原文命题 26 计算迹距离基度量的双重对偶，命题 24(2) 证明两个纯态取等，命题 16 给出有限计划的最优性。TrureTuring 对预登记 #35123 的固定定理证明有限维一阶迹距离分类的两个方向。",
+        "revision": "1731e74974c368dbdc0bdb838d29b5cf6c9653c7",
+        "sha256": "195f54a3a6b64a88b50e7271ff1dea0f25a6f8f02285c3e9286a3654e011de92"
+      },
+      "state": "preparing",
+      "target_digest": "7f0ea0dbca5a9b7246d14ee0521b63fd13fdc9600d05c8f7cc07bf6768dca6a2"
+    }
+  }
 }
